@@ -3,8 +3,8 @@
 ## PAGES
 ### Dashboard
 1. Navbar 
-   a. exactly like classical revolution except name is "Musician Suite"
-   b. Nav Items can be "Back to CRRVA", "Musician Finder", "Settings", "Logout"
+   a. exactly like classical revolution except the name is "Musician Suite"
+   b. Nav Items can be, "Musician Finder", "Settings" and then a dropdown with "Back to RVA"  and "Logout"
 2. Content
    a. Section to see all open gigs on the site
       - Each gig should show dateTime, location, instrument, and payment
