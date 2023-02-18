@@ -1,7 +1,7 @@
 PAGES
    1. MUSICIAN FINDER
 #Navbar 
-##exactly like this [https://https://www.classicalrevolutionrva.com/resources CRRVA page], except the name should be "Musician Suite"
+##exactly like this [https://www.classicalrevolutionrva.com/resources CRRVA page], except the name should be "Musician Suite"
 ##Nav Items can be, "Musician Finder", "Settings" and then a dropdown with "Back to RVA"  and "Logout"
 #Content - 4 items
 ##HEADER with name of app - "Musician Finder" - If you can think of a better name let me know
