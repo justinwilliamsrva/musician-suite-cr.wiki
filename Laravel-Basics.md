@@ -7,3 +7,4 @@
 [https://laravel.com/docs/10.x#your-first-laravel-project](https://laravel.com/docs/10.x#your-first-laravel-project)<br />
 ## MCV STRUCTURE
 
+
