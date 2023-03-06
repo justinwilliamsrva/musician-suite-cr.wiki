@@ -1,5 +1,9 @@
 ### Laravel is a PHP Framework that provides programmers with a quick way to create powerful web apps
-I'll add put some quick tutorials below soon to help get you started. 
 ## RUNNING LARAVEL LOCALLY
+[https://brew.sh/](https://brew.sh/)
+[https://stackoverflow.com/questions/51656914/how-to-install-composer-on-macos](https://stackoverflow.com/questions/51656914/how-to-install-composer-on-macos)
+[https://getcomposer.org/doc/00-intro.md#globally](https://getcomposer.org/doc/00-intro.md#globally)
+[https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+[https://laravel.com/docs/10.x#your-first-laravel-project](https://laravel.com/docs/10.x#your-first-laravel-project)
 ## MCV STRUCTURE
 
