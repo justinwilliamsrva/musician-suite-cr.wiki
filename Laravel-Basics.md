@@ -14,12 +14,12 @@ Run nvm use<br />
 Run nvm run dev<br />
 ## Setting up Database
 <p>Create sqlite - touch database.sqlite<p>
-Add absolute path to .env
-Migrate and Seeed - php artisan migrate:refresh --seed
+Add absolute path to .env<br />
+Migrate and Seeed - php artisan migrate:refresh --seed<br />
 ## MVC STRUCTURE
-Hits routes folder
-Returns a Controller->View OR returns View
-Model organizes the database
+Hits routes folder<br />
+Returns a Controller->View OR returns View<br />
+Model organizes the database<br />
 
 
 
