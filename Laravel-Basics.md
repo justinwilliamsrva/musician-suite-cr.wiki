@@ -6,14 +6,14 @@
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)<br />
 [https://laravel.com/docs/10.x#your-first-laravel-project](https://laravel.com/docs/10.x#your-first-laravel-project)<br />
 ## RUNNING PROJECT LOCALLY
-Clone Repo
-Copy .env_example to .env
-Create App Key
-Run php artisan serve
-Run nvm use
-Run nvm run dev
+Clone Repo<br />
+Copy .env_example to .env<br />
+Create App Key<br />
+Run php artisan serve<br />
+Run nvm use<br />
+Run nvm run dev<br />
 ## Setting up Database
-Create sqlite - touch database.sqlite
+<p>Create sqlite - touch database.sqlite<p>
 Add absolute path to .env
 Migrate and Seeed - php artisan migrate:refresh --seed
 ## MVC STRUCTURE
