@@ -12,7 +12,7 @@ Create App Key<br />
 Run php artisan serve<br />
 Run nvm use<br />
 Run nvm run dev<br />
-## Setting up Database
+## SETTING UP DATABASE
 <p>Create sqlite - touch database.sqlite<p>
 Add absolute path to .env<br />
 Migrate and Seeed - php artisan migrate:refresh --seed<br />
